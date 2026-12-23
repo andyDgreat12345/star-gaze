@@ -1,0 +1,233 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("/stellargaze/assets/sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --leaf: #0b1218;
+  --sheet: #101b22;
+  --sand: #1a2932;
+  --ink: #f2f5f4;
+  --muted: #b5c1c6;
+  --hair: #304047;
+  --mint: #9fe5d0;
+  --rust: #9fe5d0;
+  --seal: #ffcd9e;
+  --base: var(--sheet);
+  --chrome: #090f14;
+  --button-ink: #10191b;
+  --sans: "DM Sans", sans-serif;
+  --type: var(--sans);
+}
+
+body,
+.maplibregl-map {
+  font-family: var(--sans);
+}
+
+body {
+  background: var(--leaf);
+  color: var(--ink);
+}
+
+header,
+.surveybar,
+#atlasPanel,
+.testing,
+dialog,
+#atlasTools,
+#citymap aside,
+#citymap #tools,
+#citymap #cellInfo,
+#streetPanel,
+#streetBack,
+#streetNorth {
+  color-scheme: dark;
+  --gold: #ffcd9e;
+  --sky: #a6caff;
+}
+
+header,
+.surveybar {
+  background: var(--chrome);
+}
+
+.brand {
+  font: 750 1.375rem/1 var(--sans);
+  letter-spacing: -.045em;
+}
+
+.modes button {
+  color: #d2dce0;
+}
+
+.modes button[aria-pressed=true]::after {
+  background: var(--mint);
+}
+
+.actions .product-nav {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--rust);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.actions .product-nav:hover,
+.actions .product-nav:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.actions button.cta,
+.testing .btn.fill {
+  color: var(--button-ink);
+  background: var(--seal);
+  border-color: transparent;
+}
+
+.actions button.cta:hover,
+.testing .btn.fill:hover {
+  color: var(--button-ink);
+  background: #ffdfbf;
+  border-color: transparent;
+}
+
+#surveyHealth {
+  color: var(--mint);
+}
+
+#atlasPanel,
+#atlasTools .a-box,
+#citymap aside,
+#citymap #tools > *,
+#citymap #cellInfo,
+#streetPanel,
+#streetBack,
+#streetNorth {
+  background: var(--sheet);
+  scrollbar-color: var(--hair) transparent;
+}
+
+#atlasPanel .bay,
+.nightPlot {
+  color: var(--muted);
+}
+
+#notice,
+#atlasPanel #atlasSurvey,
+#atlasTools button + button,
+#overview,
+.mapKeys,
+.mapKeys button + button,
+.testing .btn,
+.testing input,
+.testing select,
+.testing .drop,
+.queue .rank {
+  border-color: var(--hair);
+}
+
+#atlasDays button:hover,
+#atlasRows button:hover,
+.testing .drop:hover,
+.testing .drop.over,
+.testing .drop:focus-within,
+.testing .btn:hover,
+.queue button[aria-pressed=true] {
+  background: var(--sand);
+}
+
+.testing,
+dialog {
+  --ink: #f2f5f4;
+  --good: #9fe5d0;
+  --bad: #ffab97;
+  --ochre: #ffcd9e;
+}
+
+#workspace,
+#toolDialog,
+#guide {
+  scrollbar-color: var(--hair) transparent;
+}
+
+.reportHead {
+  border-color: var(--hair);
+}
+
+.testing p,
+dialog p,
+.testing .muted,
+.checks button svg,
+.queue button > b,
+.testing th,
+#streetCompact {
+  color: var(--muted);
+}
+
+.breakdown .good,
+.quantities .good b::before,
+.errorMetric i {
+  background: var(--good);
+}
+
+.breakdown .bad,
+.quantities .bad b::before {
+  background: var(--bad);
+}
+
+.breakdown .orange,
+.quantities .orange b::before,
+.errorMetric + .errorMetric i {
+  background: var(--ochre);
+}
+
+.errorMetric > div,
+#atlasRows i {
+  background: var(--sand);
+}
+
+#overview {
+  background: var(--sheet);
+}
+
+.mapReadout,
+.mapCredit,
+.maplibregl-popup-content {
+  color: var(--ink);
+  background: var(--sheet);
+}
+
+.mapScale,
+.testing code {
+  color: var(--ink);
+}
+
+.mapScale {
+  border-bottom-color: var(--ink);
+}
+
+.queue button[aria-pressed=true] .rank {
+  color: var(--button-ink);
+}
+
+@media (max-width: 990px) {
+  .brand {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 385px) {
+  .brand {
+    font-size: 1.1rem;
+  }
+
+  .actions .product-nav {
+    font-size: .75rem;
+  }
+}
