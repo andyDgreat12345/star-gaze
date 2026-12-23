@@ -6,13 +6,32 @@
 <meta name="theme-color" content="#f9f6ee"><meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NiIgaGVpZ2h0PSI0MiIgdmlld0JveD0iMCAwIDQ2IDQyIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZmlsbD0iI2JlNDYyMCI+CiAgPHJlY3Qgd2lkdGg9IjQ2IiBoZWlnaHQ9IjQyIiBmaWxsPSIjZjhmNmVlIiByeD0iNiIvPjxwYXRoIGQ9Ik0xNSAyNWE4IDggMCAwIDEgMTYgMFoiLz4KICA8cGF0aCBkPSJNMTMuMDAgMjUuMDBMMi4wMCAyNS4wME0xMy4xNSAyMy4yNkw4LjcyIDIyLjQ4TTEzLjYwIDIxLjU4TDcuNTAgMTkuMzZNMTQuMzQgMjAuMDBMNC44MSAxNC41ME0xNS4zNCAxOC41N0wxMC4zNiAxNC4zOU0xNi41NyAxNy4zNEwxMy42OCAxMy44OU0xOC4wMCAxNi4zNEwxMi41MCA2LjgxTTE5LjU4IDE1LjYwTDE4LjA0IDExLjM3TTIxLjI2IDE1LjE1TDIwLjEzIDguNzVNMjMuMDAgMTUuMDBMMjMuMDAgNC4wME0yNC43NCAxNS4xNUwyNS44NyA4Ljc1TTI2LjQyIDE1LjYwTDI3Ljk2IDExLjM3TTI4LjAwIDE2LjM0TDMzLjUwIDYuODFNMjkuNDMgMTcuMzRMMzIuMzIgMTMuODlNMzAuNjYgMTguNTdMMzUuNjQgMTQuMzlNMzEuNjYgMjAuMDBMNDEuMTkgMTQuNTBNMzIuNDAgMjEuNThMMzguNTAgMTkuMzZNMzIuODUgMjMuMjZMMzcuMjggMjIuNDhNMzMuMDAgMjUuMDBMNDQuMDAgMjUuMDBNMiAyOGg0Mk04IDMxLjVoMTJtMyAwaDE0TTE0IDM1aDE1bS05IDNoNiIgc3Ryb2tlPSIjYmU0NjIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iMS43Ii8+CiA8L3N2Zz4K">
 <link rel="stylesheet" href="city.css"><script defer src="city.js"></script>
+<style>
+.product-return {
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+.product-return-label {
+  display: block;
+  margin-top: 4px;
+  font: 700 11px/1.2 system-ui, sans-serif;
+  letter-spacing: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.product-return:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+</style>
 </head>
 <body class="city-on">
 <header>
- <div class="brand"><svg width="46" height="42" viewBox="0 0 46 42" aria-hidden="true" fill="currentColor">
+ <a class="brand product-return" href="https://andydgreat12345.github.io/stellargaze/#cloud-demo" aria-label="Back to the StellarGaze product website"><svg width="46" height="42" viewBox="0 0 46 42" aria-hidden="true" fill="currentColor">
   <path d="M15 25a8 8 0 0 1 16 0Z"/>
   <path d="M13.00 25.00L2.00 25.00M13.15 23.26L8.72 22.48M13.60 21.58L7.50 19.36M14.34 20.00L4.81 14.50M15.34 18.57L10.36 14.39M16.57 17.34L13.68 13.89M18.00 16.34L12.50 6.81M19.58 15.60L18.04 11.37M21.26 15.15L20.13 8.75M23.00 15.00L23.00 4.00M24.74 15.15L25.87 8.75M26.42 15.60L27.96 11.37M28.00 16.34L33.50 6.81M29.43 17.34L32.32 13.89M30.66 18.57L35.64 14.39M31.66 20.00L41.19 14.50M32.40 21.58L38.50 19.36M32.85 23.26L37.28 22.48M33.00 25.00L44.00 25.00M2 28h42M8 31.5h12m3 0h14M14 35h15m-9 3h6" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.7"/>
- </svg><span>Star <em>Gaze</em></span></div>
+ </svg><span>Star <em>Gaze</em><span class="product-return-label">← Back to product</span></span></a>
  <div class="modes" role="group" aria-label="Testing workspace"><button id="city" aria-pressed="true"><span>City<span class="navLong"> map</span></span></button><button id="aerial" aria-pressed="false"><span><span class="navLong">Futian </span>3D</span></button><button id="street" aria-pressed="false"><span>Street<span class="navLong"> view</span></span></button><button id="analysis">Analysis</button><button id="plan">Next tests</button></div>
  <div class="actions"><button id="upload" class="cta"><i data-icon="upload"></i>Upload CSV</button><a id="lab" href="/map?extent=field&amp;campaign=32f0bfe9685a0df6440252862f1988128cd1b0d1ae000a1afa00f3c91da2a29f">Data Lab <i data-icon="arrow-up-right"></i></a><button class="icon" id="help" title="Guide and sources" aria-label="Guide and sources"><i data-icon="info"></i></button></div>
 </header>
