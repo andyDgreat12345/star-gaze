@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "Disposable accounts and synthetic check readings. No writes to live records.",
+  "checks": [
+    "Public rehearsal reveal is isolated from real reports and the untouched frozen example.",
+    "Account-scoped freeze, idempotent retries, changed-request rejection and private reads.",
+    "Independent references import atomically, deduplicate retries and preserve immutable predictions.",
+    "Printed inspection respects selected dates and coverage, private evidence, empty slices and rehearsal isolation.",
+    "All three original evidence CSVs download byte-for-byte for the owner, with idempotent imports and private-only access.",
+    "Private drives remain ineligible until the precise owner submission is released. The same frozen report can then enter review.",
+    "The inspection includes matched error when real-study records are published; test fixtures stay on the disposable server.",
+    "Consent, reviewer return and approval, post-submit lock and public evidence redaction.",
+    "Reports, visibility and scored independent readings survive a server restart."
+  ]
+}

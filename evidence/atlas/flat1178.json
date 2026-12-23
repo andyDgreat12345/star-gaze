@@ -1,0 +1,53 @@
+{
+  "stats": [
+    {
+      "label": "start",
+      "info": {
+        "class": "city-on",
+        "state": {
+          "flat": "true",
+          "ready": "yes",
+          "stage": "wide",
+          "mode": "night",
+          "area": "0",
+          "zone": "0",
+          "date": "2026-12-16",
+          "zoom": "9.269",
+          "pitch": "0.0"
+        },
+        "canvas": true,
+        "overflow": [
+          0,
+          0
+        ],
+        "height": 669,
+        "hint": "2D mode · Enable WebGL 2 for buildings"
+      }
+    },
+    {
+      "label": "district",
+      "info": {
+        "class": "city-on",
+        "state": {
+          "flat": "true",
+          "ready": "yes",
+          "stage": "regions",
+          "mode": "regions",
+          "area": "0",
+          "zone": "0",
+          "date": "2026-12-16",
+          "zoom": "9.269",
+          "pitch": "0.0"
+        },
+        "canvas": true,
+        "overflow": [
+          0,
+          0
+        ],
+        "height": 669,
+        "hint": "2D mode · Enable WebGL 2 for buildings"
+      }
+    }
+  ],
+  "errs": []
+}

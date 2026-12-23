@@ -1,0 +1,21 @@
+{
+  "name": "stargaze-mac-data-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "@electric-sql/pglite": "0.5.16"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  }
+}

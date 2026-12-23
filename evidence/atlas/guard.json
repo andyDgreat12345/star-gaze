@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "findings": [
+    "outage kept the verified view",
+    "wrong kept the verified view",
+    "future kept the verified view",
+    "split kept the verified view",
+    "tiny kept the verified view",
+    "palette kept the verified view",
+    "sparse kept the verified view",
+    "older kept the verified view",
+    "blank kept the verified view",
+    "undated-pair kept the verified view",
+    "undated-wrong-day kept the verified view",
+    "undated-incomplete kept the verified view",
+    "Verified dated pair recovered the daytime scene"
+  ],
+  "errors": []
+}

@@ -1,0 +1,32 @@
+import {build} from 'esbuild';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+process.chdir(root);
+const req=createRequire(import.meta.url);
+const out=path.join(root,'release');
+await fs.mkdir(out,{recursive:true});
+await fs.cp('public',out+'/public',{recursive:true});
+await fs.copyFile('city/index.html',out+'/city.html');
+for(const file of ['city.js','city.css'])await fs.copyFile('city/'+file,out+'/public/'+file);
+await fs.copyFile('city/tiles.json',out+'/public/atlas-pack.json');
+await fs.mkdir(out+'/licenses',{recursive:true});
+await fs.copyFile('city/MapLibre-LICENSE.txt',out+'/licenses/MapLibre.txt');
+await fs.cp('data',out+'/data',{recursive:true});
+await fs.cp('supabase',out+'/supabase',{recursive:true});
+const pg=path.dirname(path.dirname(req.resolve('@electric-sql/pglite')));
+await fs.cp(pg,out+'/node_modules/@electric-sql/pglite',{recursive:true,filter:f=>!f.endsWith('.map')});
+const dev={absWorkingDir:root,bundle:true,format:'esm',legalComments:'eof',jsx:'automatic',logLevel:'warning',nodePaths:[path.resolve('node_modules')]};
+await build({...dev,entryPoints:['ui/client.tsx'],minify:true,platform:'browser',define:{'process.env.NODE_ENV':'"production"'},outfile:out+'/public/lab.js'});
+await build({...dev,entryPoints:['ui/verify.tsx'],minify:true,platform:'browser',define:{'process.env.NODE_ENV':'"production"'},outfile:out+'/public/verify.js'});
+await build({...dev,entryPoints:['src/server.mjs'],platform:'node',target:'node24',external:['@electric-sql/pglite'],loader:{'.csv':'text'},outfile:out+'/server.mjs'});
+const css=(await fs.readFile('app/globals.css','utf8')).replace(/^@import[^;]+;\s*/gm,'');
+await fs.writeFile(out+'/public/lab.css',css);
+await fs.cp('operator',out,{recursive:true});
+for(const project of ['react','react-dom','scheduler','lucide-react','esbuild']){
+ const name=project==='esbuild'?'LICENSE.md':'LICENSE';
+ await fs.mkdir(path.join(out,'licenses'),{recursive:true});
+ await fs.copyFile(path.join('node_modules',project,name),path.join(out,'licenses',project+'.txt'));
+}

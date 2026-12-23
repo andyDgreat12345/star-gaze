@@ -1,0 +1,32 @@
+{
+  "name": "Artificial skyglow illuminance",
+  "unit": "millilux (mlx)",
+  "lux_per_millilux": 0.001,
+  "quantity": "Estimated artificial illuminance from diffuse skyglow at ground level",
+  "source_epoch": "2014 satellite inputs, World Atlas published 2016",
+  "input": "Falchi, Cinzano, Duriscoe, Kyba, Elvidge, Baugh, Portnov, Rybnikova and Furgoni (2016), Supplement to The New World Atlas of Artificial Night Sky Brightness, GFZ Data Services",
+  "dataset_doi": "https://doi.org/10.5880/GFZ.1.4.2016.001",
+  "atlas_paper": "https://doi.org/10.1126/sciadv.1600377",
+  "method_paper": "https://doi.org/10.1002/fee.2832",
+  "full_resolution_download": "https://datapub.gfz-potsdam.de/download/10.5880.GFZ.1.4.2016.001/World_Atlas_2015.zip",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Star Gaze applies the Seymoure et al. (2025) empirical skyglow conversion and aggregates the world overview. The regional crop preserves the native grid. Original NoData is excluded.",
+  "formula": "skyglow_mlx = 2 × pi × artificial_zenith_luminance_mcd_m2",
+  "interpretation": "The conversion approximates illumination from skyglow. Geometry and atmosphere affect the ratio. Direct lamp light, moonlight and daylight are outside the model. Star Gaze field illuminance is a separate measurement.",
+  "grids": [
+    {
+      "id": "shenzhen",
+      "label": "Shenzhen and Pearl River Delta",
+      "resolution": "30 arcseconds",
+      "download": "/lighting/shenzhen-skyglow.tif"
+    },
+    {
+      "id": "world",
+      "label": "World overview",
+      "resolution": "0.1° mean",
+      "download": "/lighting/world-skyglow.tif"
+    }
+  ],
+  "zenith_magnitude": "Modeled total zenith brightness = 22 − 2.5 log10(1 + artificial zenith luminance in mcd/m² / 0.174), using the World Atlas natural background assumption. This is a historical model estimate."
+}

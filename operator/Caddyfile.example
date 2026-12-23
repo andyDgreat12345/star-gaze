@@ -1,0 +1,4 @@
+# Replace the example host with the team's actual public hostname.
+lab.example.org {
+    reverse_proxy 127.0.0.1:5187
+}

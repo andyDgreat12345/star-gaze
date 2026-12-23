@@ -1,0 +1,60 @@
+{
+  "fixture": false,
+  "checks": [
+    {
+      "width": 390,
+      "navFits": true,
+      "city": true
+    },
+    {
+      "width": 320,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 375,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 414,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 768,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 1024,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 1180,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 1200,
+      "navFits": true,
+      "city": false
+    },
+    {
+      "width": 1440,
+      "navFits": true,
+      "city": true
+    },
+    {
+      "verificationMap": true,
+      "tileResponse": "stalled",
+      "localStreets": true
+    },
+    {
+      "verificationMap": true,
+      "tileResponse": "available",
+      "localStreets": false
+    }
+  ]
+}

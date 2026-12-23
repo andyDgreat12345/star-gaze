@@ -1,0 +1,23 @@
+{
+  "target": "http://127.0.0.1:5194/star-gaze/",
+  "checks": [
+    "1440 map opens with the full Shenzhen extent",
+    "1440 vector tiles load under the project path",
+    "1440 Nanshan opens in 3D",
+    "1440 modeled streets show estimated population",
+    "1440 analysis opens the public survey",
+    "1440 plan downloads eight GeoJSON test proposals",
+    "1440 CSV is analyzed and retained in the browser",
+    "1440 browser demo never calls the private server API",
+    "390 map opens with the full Shenzhen extent",
+    "390 vector tiles load under the project path",
+    "390 Nanshan opens in 3D",
+    "390 modeled streets show estimated population",
+    "390 analysis opens the public survey",
+    "390 plan downloads eight GeoJSON test proposals",
+    "390 CSV is analyzed and retained in the browser",
+    "390 browser demo never calls the private server API",
+    "No browser runtime errors"
+  ],
+  "errors": []
+}

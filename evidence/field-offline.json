@@ -1,0 +1,32 @@
+{
+  "checks": [
+    "Original file opens the full quality report",
+    "Offline report contains withheld tests, field coverage and flags",
+    "Filter isolates 25 retained readings",
+    "Filtered CSV contains header and 84 source records",
+    "Review paging works",
+    "GeoJSON plan includes eight ranked points",
+    "Street overview loaded",
+    "Test point appears at its actual coordinates",
+    "Returning to plan retains selected stop",
+    "Missing required column is explained",
+    "Reading saved locally with access label",
+    "Single measurement updates local model",
+    "Single point street mode works",
+    "Same-meter repeat measurement identifies changed cell",
+    "Two local uploads survive reload",
+    "No GPS never reuses the example map",
+    "No unsupported recommendations when records excluded",
+    "Outside model yields analysis and no incorrect 3D route",
+    "Outside-model plans still available",
+    "Full upload renders 99 modeled cells",
+    "Rebuilt route offers navigation and population",
+    "Temporary surveys clear and local deletion persists",
+    "Phone analysis fits",
+    "Phone plan fits",
+    "Phone upload fits",
+    "Temporary mobile import works",
+    "No browser errors"
+  ],
+  "errors": []
+}

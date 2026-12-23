@@ -1,0 +1,32 @@
+✔ frozen fixture fingerprints match actual source and reproduce every grid cell and checkpoint (165.077417ms)
+✔ zero lux, duplicate retry, conflict detection, independent ID, blank and nonzoned values (1.785416ms)
+✔ mismatched references remain auditable without contributing to matched scores (0.705292ms)
+✔ one median per checkpoint, classes and ranked discrepancy ahead of a coverage gap (0.463959ms)
+✔ parked screen scores labeled windows, catches false alarms and sustained misses, and marks inadequate coverage (3.546167ms)
+✔ three separate acquisition minutes on each date detect a same-device 4 lx shift (4.622167ms)
+✔ a single campaign retains its own quality counts while public ground coverage guides fieldwork (0.458ms)
+✔ saturation removes both new and previously stored readings from the usable set (0.856125ms)
+✔ real CSV and the installed map use the same 20 m cells and QC counts (261.693708ms)
+✔ mixed health checks keep original row numbers and explain duplicates, jumps, out-of-order data, and sensor issues (1.971125ms)
+✔ a copy can carry a warning but cannot launder saturation or create extra light support (0.554125ms)
+✔ quoted records, zeros and explicit timestamps are preserved; unusable or malformed data never fabricate a target (2.928292ms)
+✔ a same-meter comparison requires distinct minutes in the same local clock window and matching calibration (3.805708ms)
+✔ suggestions follow the actual survey, accept a mapped checkpoint, reject unknown ground and honor spacing (134.16475ms)
+✔ bounded model comparison retains every row and every site on a 5,000-row upload (594.00225ms)
+✔ cross-check reports genuine withheld predictions and never removes a measurement (331.664667ms)
+✔ cross-check abstains on sparse observations (3.458ms)
+✔ screen preserves originals and sustained transitions and flags one or two bracketed peaks (2.429208ms)
+✔ local value is supported, continuous, repeat-density robust, and masked away from the route (2.864834ms)
+✔ supplied field CSV preserves all source rows and yields reproducible screened estimates (59.215125ms)
+✔ independent counts match in space and time, reject invalid input and require ten varying sites (10.271458ms)
+✔ a survey around a block supports an outdoor estimate and a one-sided drive leaves the far side blank (0.430334ms)
+✔ regional precedence, missing cells, band isolation and RGBA tiles agree with the selected grid (61.536042ms)
+✔ tagged entrances, sidewalks and plazas use true geometries and access rules (15.230667ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1463.925083

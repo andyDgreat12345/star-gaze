@@ -1,0 +1,95 @@
+{
+  "provider": "Stargazing Hub / 天文通",
+  "viewer": "https://www.darkmap.cn/?stargazing=1",
+  "provider_guide": "https://laysky.com/guide/light-pollution-map-guide.html",
+  "provider_method": "https://lightpollutionmap.app/about-data/",
+  "verified_on": "2026-11-24",
+  "scope": "Public datasets and products identified in the Chinese stargazing viewer, its layer picker and provider documentation. Provider-rendered layers are shown in the original interactive viewer.",
+  "catalog": [
+    {
+      "name": "World Atlas (WA)",
+      "access": "Star Gaze raster and GIS download",
+      "detail": "Falchi et al. World Atlas. Star Gaze derives historical skyglow illuminance from its original zenith luminance grid.",
+      "source": "https://doi.org/10.5880/GFZ.1.4.2016.001"
+    },
+    {
+      "name": "Annual light pollution maps",
+      "access": "DarkMap viewer",
+      "detail": "The Chinese picker offers 2012, 2015, 2019, 2024 and 2025. These are the publisher’s modeled sky-brightness maps. Its international site also describes a provisional 2026 estimate.",
+      "source": "https://lightpollutionmap.app/about-data/"
+    },
+    {
+      "name": "VIIRS nighttime lights",
+      "access": "Star Gaze annual grids and DarkMap viewer",
+      "detail": "The picker offers 2015, 2019 and 2024. The public page also documents 2023. Star Gaze includes all 14 annual EOG composites from 2012 through 2025 in a world overview and at native resolution around the Shenzhen survey.",
+      "source": "https://eogdata.mines.edu/products/vnl/"
+    },
+    {
+      "name": "Current satellite clouds",
+      "access": "Star Gaze infrared overlay and DarkMap viewer",
+      "detail": "The Chinese viewer credits JMA Himawari imagery. The international compositor also credits CIRA/NOAA and EUMETSAT Meteosat. The viewer gives observation times. The Star Gaze map uses dated Himawari-9 band 13 imagery via NASA GIBS.",
+      "source": "https://lightpollutionmap.app/about-data/"
+    },
+    {
+      "name": "Cloud cover forecast",
+      "access": "DarkMap viewer and archived Shenzhen reference",
+      "detail": "Hourly total cloud cover from ECMWF IFS, rendered by the publisher. The forecast carries its own run time. Star Gaze also supplies hourly IFS cloud cover (%) for the August 15 pilot.",
+      "source": "https://www.darkmap.cn/?stargazing=1"
+    },
+    {
+      "name": "Aerosol forecast",
+      "access": "DarkMap viewer and archived Shenzhen reference",
+      "detail": "Forecast aerosol optical depth (AOD) for the selected time. The live viewer supplies the layer and legend. Star Gaze supplies archived CAMS 550 nm AOD as an independently sourced regional comparison.",
+      "source": "https://www.darkmap.cn/?stargazing=1"
+    },
+    {
+      "name": "Ground visibility forecast",
+      "access": "DarkMap viewer and archived Shenzhen reference",
+      "detail": "Hourly forecast of horizontal visibility near the surface. The field export includes regional IFS forecast visibility in meters at matching hours.",
+      "source": "https://www.darkmap.cn/?stargazing=1"
+    },
+    {
+      "name": "Stargazing weather, lunar conditions and recommended locations",
+      "access": "DarkMap viewer",
+      "detail": "Includes dated weather scores, moon phase and illumination, suggested nearby locations and curated observing places. These are planning products.",
+      "source": "https://laysky.com/guide/light-pollution-map-guide.html"
+    },
+    {
+      "name": "Sky-quality and observing classifications",
+      "access": "DarkMap viewer",
+      "detail": "Modeled SQM, Bortle and Chinese dark-sky classes, annual and seasonal trends, tonight’s light-pollution estimate, all-sky simulation and visibility guidance. These displayed estimates are distinct from Star Gaze instrument readings.",
+      "source": "https://lightpollutionmap.app/about-data/"
+    }
+  ],
+  "annual_radiance": {
+    "producer": "Earth Observation Group, Payne Institute for Public Policy, Colorado School of Mines",
+    "notice": "This product was made utilizing VIIRS Nighttime Lights data produced by the Earth Observation Group, Payne Institute for Public Policy, Colorado School of Mines.",
+    "citation": "https://doi.org/10.3390/rs13050922",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "mirror": "https://data-geo.baobabtech.app/vnl",
+    "mirror_role": "Independent COG mirror of EOG annual average_masked data.",
+    "unit": "nW/cm²/sr",
+    "source_band": "average_masked",
+    "regional_file": "/lighting/shenzhen-viirs-2012-2025.tif",
+    "pixel_size": "15 arcseconds",
+    "period": "2012–2025. 2012 starts in April. V2.1 through 2021 and V2.2 from 2022.",
+    "changes": "Star Gaze clipped native 15-arcsecond cells to the Shenzhen survey region. The world overview aggregates radiance weighted by valid area into 0.5° cells. Both downloads have one band per year. Zero is valid background-masked radiance. Missing values remain missing.",
+    "world_file": "/lighting/world-viirs-2012-2025.tif",
+    "world_resolution": "0.5° regional averages from radiance-times-area and valid-area aggregates, about 65°S–75°N."
+  },
+  "regional_atmosphere": {
+    "url": "/lighting/shenzhen-atmosphere.json",
+    "date_utc": "2026-08-15",
+    "kind": "Archived regional forecasts",
+    "source": "ECMWF IFS and Copernicus CAMS, distributed by Open-Meteo",
+    "scope": "Pairs the UTC hour with a fixed Shenzhen reference for readings within 10 km. Provider grid centers and original API requests are included."
+  },
+  "himawari": {
+    "source": "https://worldview.earthdata.nasa.gov/?l=Himawari_AHI_Band13_Clean_Infrared",
+    "product": "Himawari-9 AHI band 13, 10.3 µm",
+    "provider": "Japan Meteorological Agency, distributed by NASA GIBS",
+    "cadence": "10-minute source imagery, full UTC hours selectable on Star Gaze",
+    "access": "Dated imagery, subject to GIBS availability."
+  }
+}

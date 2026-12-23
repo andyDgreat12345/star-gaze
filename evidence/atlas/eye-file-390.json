@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "findings": [
+    "Yuehai camera is in the selected region",
+    "Yuehai rail reports the camera cell from both real layers",
+    "Yuehai has no invented field reading",
+    "Yuehai switches rendering layers",
+    "Missing WorldPop stays unavailable",
+    "Move 10 m and play",
+    "Scrub and look around while paused",
+    "Yuehai returns to the local buildings",
+    "Buji camera is in the selected region",
+    "Buji rail reports the camera cell from both real layers",
+    "Buji has no invented field reading",
+    "Buji switches rendering layers",
+    "Toggle cell highlight",
+    "Buji returns to the local buildings",
+    "Real model-review point opens the survey layer in the street viewer",
+    "Escape returns to map",
+    "No runtime errors"
+  ],
+  "scenes": [
+    {
+      "id": 4,
+      "area": "Yuehai",
+      "road": "Yijing 4th Road",
+      "elapsed": 180,
+      "xy": [
+        113.94117545161578,
+        22.518289491731643
+      ],
+      "night": "≥ 38.2",
+      "people": "—",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 7,
+      "area": "Buji",
+      "road": "Local street",
+      "elapsed": 167,
+      "xy": [
+        114.10915911197662,
+        22.60369551066532
+      ],
+      "night": "≥ 38.2",
+      "people": "372",
+      "field": "No surveyed cell within 25 m"
+    }
+  ]
+}

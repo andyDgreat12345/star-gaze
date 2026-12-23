@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Star Gaze · Shenzhen</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9f6ee"><meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NiIgaGVpZ2h0PSI0MiIgdmlld0JveD0iMCAwIDQ2IDQyIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZmlsbD0iI2JlNDYyMCI+CiAgPHJlY3Qgd2lkdGg9IjQ2IiBoZWlnaHQ9IjQyIiBmaWxsPSIjZjhmNmVlIiByeD0iNiIvPjxwYXRoIGQ9Ik0xNSAyNWE4IDggMCAwIDEgMTYgMFoiLz4KICA8cGF0aCBkPSJNMTMuMDAgMjUuMDBMMi4wMCAyNS4wME0xMy4xNSAyMy4yNkw4LjcyIDIyLjQ4TTEzLjYwIDIxLjU4TDcuNTAgMTkuMzZNMTQuMzQgMjAuMDBMNC44MSAxNC41ME0xNS4zNCAxOC41N0wxMC4zNiAxNC4zOU0xNi41NyAxNy4zNEwxMy42OCAxMy44OU0xOC4wMCAxNi4zNEwxMi41MCA2LjgxTTE5LjU4IDE1LjYwTDE4LjA0IDExLjM3TTIxLjI2IDE1LjE1TDIwLjEzIDguNzVNMjMuMDAgMTUuMDBMMjMuMDAgNC4wME0yNC43NCAxNS4xNUwyNS44NyA4Ljc1TTI2LjQyIDE1LjYwTDI3Ljk2IDExLjM3TTI4LjAwIDE2LjM0TDMzLjUwIDYuODFNMjkuNDMgMTcuMzRMMzIuMzIgMTMuODlNMzAuNjYgMTguNTdMMzUuNjQgMTQuMzlNMzEuNjYgMjAuMDBMNDEuMTkgMTQuNTBNMzIuNDAgMjEuNThMMzguNTAgMTkuMzZNMzIuODUgMjMuMjZMMzcuMjggMjIuNDhNMzMuMDAgMjUuMDBMNDQuMDAgMjUuMDBNMiAyOGg0Mk04IDMxLjVoMTJtMyAwaDE0TTE0IDM1aDE1bS05IDNoNiIgc3Ryb2tlPSIjYmU0NjIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iMS43Ii8+CiA8L3N2Zz4K">
+<link rel="stylesheet" href="city.css"><script defer src="city.js"></script>
+</head>
+<body class="city-on">
+<header>
+ <div class="brand"><svg width="46" height="42" viewBox="0 0 46 42" aria-hidden="true" fill="currentColor">
+  <path d="M15 25a8 8 0 0 1 16 0Z"/>
+  <path d="M13.00 25.00L2.00 25.00M13.15 23.26L8.72 22.48M13.60 21.58L7.50 19.36M14.34 20.00L4.81 14.50M15.34 18.57L10.36 14.39M16.57 17.34L13.68 13.89M18.00 16.34L12.50 6.81M19.58 15.60L18.04 11.37M21.26 15.15L20.13 8.75M23.00 15.00L23.00 4.00M24.74 15.15L25.87 8.75M26.42 15.60L27.96 11.37M28.00 16.34L33.50 6.81M29.43 17.34L32.32 13.89M30.66 18.57L35.64 14.39M31.66 20.00L41.19 14.50M32.40 21.58L38.50 19.36M32.85 23.26L37.28 22.48M33.00 25.00L44.00 25.00M2 28h42M8 31.5h12m3 0h14M14 35h15m-9 3h6" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.7"/>
+ </svg><span>Star <em>Gaze</em></span></div>
+ <div class="modes" role="group" aria-label="Testing workspace"><button id="city" aria-pressed="true"><span>City<span class="navLong"> map</span></span></button><button id="aerial" aria-pressed="false"><span><span class="navLong">Futian </span>3D</span></button><button id="street" aria-pressed="false"><span>Street<span class="navLong"> view</span></span></button><button id="analysis">Analysis</button><button id="plan">Next tests</button></div>
+ <div class="actions"><button id="upload" class="cta"><i data-icon="upload"></i>Upload CSV</button><a id="lab" href="/map?extent=field&amp;campaign=32f0bfe9685a0df6440252862f1988128cd1b0d1ae000a1afa00f3c91da2a29f">Data Lab <i data-icon="arrow-up-right"></i></a><button class="icon" id="help" title="Guide and sources" aria-label="Guide and sources"><i data-icon="info"></i></button></div>
+</header>
+<div class="surveybar">
+ <div class="surveyname"><label for="surveys">Survey</label><select id="surveys" aria-label="Select survey"></select><span id="access"></span></div>
+ <button id="stopFollow" hidden><i data-icon="radio"></i><span>Following · Stop</span></button>
+ <button id="surveyHealth" title="Inspect survey quality"></button>
+ <div class="right"><button id="devices" aria-label="Devices"><i data-icon="radio"></i><span>Devices</span></button><button id="identity"><i data-icon="user-round"></i><span id="who">Account</span></button></div>
+</div>
+<div id="notice" role="status" hidden></div>
+<div id="workspace" class="testing" hidden></div>
+<section id="atlasPage" aria-label="Shenzhen map">
+ <div id="atlasMap" role="region" aria-label="Interactive Shenzhen map"></div>
+ <div id="atlasLoading"><span></span>Mapping Shenzhen…</div>
+ <div id="atlasPanel" class="pane" role="region" aria-label="Map layers and regional data">
+  <div id="atlasTop"><button id="atlasUp" aria-label="Back to parent region" title="Back to parent region" hidden><i data-icon="arrow-left"></i></button><span id="atlasCrumb">SHENZHEN · 深圳市</span><button id="atlasFold" aria-expanded="true" aria-label="Toggle map details" title="Toggle map details"><i data-icon="chevron-up"></i></button></div>
+  <div class="a-select location"><span id="atlasPlace">Shenzhen</span><i data-icon="chevron-down"></i><select id="atlasDistrict" aria-label="Choose district"></select></div>
+  <svg class="bay" viewBox="0 0 270 102" role="img" aria-label="Illustration of the Shenzhen skyline over the bay">
+    <defs>
+     <pattern id="shutters" width="2.7" height="2.7" patternUnits="userSpaceOnUse"><path d="M0 0v2.7" stroke="currentColor" stroke-width=".85"/></pattern>
+     <pattern id="windows" width="3.5" height="3.2" patternUnits="userSpaceOnUse"><path d="M1 .6v1.5" stroke="currentColor" stroke-width=".85"/></pattern>
+     <pattern id="floors" width="3" height="2.8" patternUnits="userSpaceOnUse"><path d="M0 1h3" stroke="currentColor" stroke-width=".55"/></pattern>
+    </defs>
+    <circle cx="193" cy="46" r="32" fill="#e67443"/>
+    <g stroke="var(--leaf)" stroke-width=".9" opacity=".83"><path d="M187 54h56m-48 4h22m-30 5h50m-84-16h23m-30-4h20m-3-4h18"/></g>
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+     <path stroke-width=".85" opacity=".82" d="M0 60L11 55l6 1 6-3 7-1 11-6 5 2 9-3 5 2 7-1 15 6 10-6 9 2 12-5 8 2 5-3 10 3 12 7 7-1 11 6 9-1 12 7 19 7 16-9 10 2 13-6 4 1 9-6 12 1M0 64l13-5 3 1 9-5 5-1m80-7 5-1m8 2 5-2 16 8m101 7 12-6 13 2"/>
+     <path stroke-width=".8" d="M25 21q4-1 6 2 1-3 5-4m-1 8q3-.5 4 1 2-3 5-3m100-7q3-.5 4 2 1-3 4-3"/>
+     <g fill="var(--leaf)" stroke-width=".92">
+      <path d="M0 79v-5h4v-8h6v3h3v-7h9v6h4V53h7v8h7v-7h9v7h5V51h6v12h12v-6h7V46h9v14h7v13h11V54h7v-6h9v10h8V46h7v17h9v-7h8v9h5v-5h10v7h14v-4h8v4h10V55h8v3h4V44h6v4h3v12h9V49h6v-5h3v6h3v16h9v-9h5v13h9v4h4v5Z"/>
+      <path fill="url(#windows)" d="M13 62h9v12h-9zM26 53h7v18h-7zM40 54h9v19h-9zM79 46h9v30h-9zM113 48h9v29h-9zM130 46h7v28h-7zM159 60h10v15h-10zM201 55h8v20h-8zM231 50h12v25h-12z"/>
+      <path d="M35 77V42l5-5 3 4v35M39 38v38m-2-32v29M50 75V44l7-2v33M65 76l1-43q1-10 6-12 3 3 3 12l1 43z"/>
+      <path fill="url(#shutters)" d="M65 76l1-43q1-10 6-12l-1 55z"/>
+      <path d="M64 35h12m-5-8v47M89 76l3-49 4-11 1-12 2 12 5 11 2 49z"/>
+      <path fill="url(#floors)" d="M94 74l1-48 2-10 3 10 1 48z"/><path fill="currentColor" d="M100 24l3 4 3 47h-5z"/>
+      <path d="M90 59h15M92 36h11m-10-9h10m-7-11h2M123 72V35l5-4 1 41zM135 78V36l8-4 3 4v42zM143 32v43M138 39v34m2-35v28m-5-23h11M179 76q1-31 7-44 6 13 7 44z"/>
+      <path fill="url(#shutters)" d="M179 76q1-31 7-44l-1 44z"/><path d="M186 36l3 37m26 0V37l7-5 3 42zM221 35v39m-4-30v29M244 73V53h5v20"/>
+      <path d="M5 78V71h8v-3h6v4h10V62h7v12h9v-6h7V57h9v10h6v6h10v-9h6v6h6v-3h10v6h8v-9h5v-3h5v11h7v-8h7v7h6v-5h9v6l8-2 4-4q7 6 16 6l7 1v-4h8v-6h5v8h6v-4h11v5h9v-6h9v6h8v-6h8v4h13v4h12v5H5Z"/>
+      <path fill="url(#shutters)" d="M29 62h7v15h-7zM52 57h9v17h-9zM77 64h6v11h-6zM107 65h10v10h-10zM124 64h7v11h-7zM137 66h9v9h-9zM189 63h5v13h-5zM201 67h10v8h-10zM220 66h9v10h-9z"/>
+     </g>
+     <path stroke-width="1.4" d="M0 79h270M0 77h17m3 0h21m5 0h27m12 0h43m3 0h35m18 0h49m2 0h29"/>
+     <path stroke-width=".85" d="M0 82h36m7 0h22m10 0h35m6 0h68m6 0h65m6 0h9M10 85h47m4 0h16m5 0h9m5 0h29m16 0h23m52 0h47m-237 3h9m10 0h21m21 0h22m12 0h30m76 0h16M12 92h12m33-1h16m5 0h18m2 0h6m22 0h7m-40 3h16m13 2h9m-48 1h10m-25-1h7m143-5h9m-91 3h6"/>
+     <path stroke="#d8582a" d="M169 85h41m-27 3h14m5 0h9m-46 2h13m10 1h16m-24 2h14m3 2h5m-16 2h5"/>
+     <path d="M26 90h12l-2 2h-7zM33 82v8l-5-1zM244 87h16l-3 2h-11Z" fill="currentColor"/>
+    </g>
+   </svg>
+  <button id="atlasLocator" hidden aria-label="Show the whole city"></button>
+  <div id="atlasCompact"><button id="atlasExpand"><span id="atlasSummary"></span><i data-icon="layers"></i></button><div id="atlasCompactRamp"></div><div id="atlasSmallScale"></div><button id="atlasMobileField"><span>Find field survey</span><i data-icon="arrow-right"></i></button></div>
+  <div id="atlasDetails">
+   <div id="atlasWardWrap" class="a-select subarea" hidden><span id="atlasWardName"></span><i data-icon="chevron-down"></i><select id="atlasWard" aria-label="Choose subdistrict"></select></div>
+   <div class="a-row a-source">
+    <div class="a-select"><span id="atlasLayerTitle"></span><small id="atlasAuto">Auto</small><i data-icon="chevron-down"></i><select id="atlasLayer" aria-label="Choose map layer">
+     <option value="auto">Automatic by zoom</option>
+     <option value="night">Night lights · satellite</option>
+     <option value="regions">Regional gradient</option>
+     <option value="day">Daytime · true color</option>
+     <option value="annual">2025 annual radiance</option>
+     <option value="population">2020 population</option>
+    </select></div>
+   </div>
+   <div class="a-row a-dated">
+    <span id="atlasProduct">VIIRS</span><b>·</b>
+    <div class="a-select"><span id="atlasDateText"></span><i data-icon="chevron-down"></i><select id="atlasDate" aria-label="Satellite observation date"></select></div>
+    <button id="atlasSync" title="Check NASA for the latest imagery" aria-label="Check NASA for the latest imagery"><i data-icon="refresh-cw"></i></button>
+   </div>
+   <div id="atlasLegend">
+    <div class="a-row a-label"><span id="atlasUnit"></span><span id="atlasMeasure"></span></div>
+    <div id="atlasRamp"></div><div id="atlasTicks"></div>
+   </div>
+   <div id="atlasValue"><div class="a-row"><strong id="atlasNumber"></strong><span id="atlasDescription"></span></div><div id="atlasCount"></div></div>
+   <div id="atlasDays" role="group" aria-label="Seven recent nights"></div>
+   <button id="atlasCompare"><span id="atlasCompareTitle">Compare districts</span><i data-icon="chevron-right"></i></button>
+   <div class="a-row a-field">Field survey<button class="switch" id="atlasField" role="switch" aria-checked="true" aria-label="Show field measurements"></button></div>
+   <div id="atlasFieldInfo"></div><div id="atlasLux" hidden><div></div><div>0<span>5</span><span>12</span><span>25+</span></div></div>
+   <button id="atlasSurvey"><span>Find survey</span><i data-icon="arrow-right"></i></button>
+  </div>
+ </div>
+ <div id="atlasTools" aria-label="Map controls">
+  <button id="atlasCompass" class="a-box" aria-label="Orient north" title="Orient north"><span><b>N</b><svg viewBox="0 0 20 24" width="17" height="20"><path d="M10 1L3 21L10 17Z" fill="#e46a39"/><path d="M10 1L17 21L10 17Z" fill="#464940"/></svg></span></button>
+  <div class="a-box"><button id="atlasIn" aria-label="Zoom city map in" title="Zoom in"><i data-icon="plus"></i></button><button id="atlasOut" aria-label="Zoom city map out" title="Zoom out"><i data-icon="minus"></i></button></div>
+  <div class="a-box"><button id="atlasTilt" aria-label="Toggle perspective" title="Toggle perspective"><i data-icon="box"></i></button><button id="atlasReset" title="Fit all of Shenzhen" aria-label="Fit all of Shenzhen"><i data-icon="scan"></i></button></div>
+ </div>
+ <div id="atlasDock">
+  <div id="atlasHint"></div>
+  <div class="a-box" id="atlasStages" role="group" aria-label="Explore by scale">
+   <button id="atlasWide">Citywide</button>
+   <button id="atlasRegions">Regions</button>
+   <button id="atlasBlocks">3D buildings</button>
+   <button id="atlasStreet">Street</button>
+  </div>
+ </div>
+ <button id="atlasPin" hidden title="Explore the measured route"><span>Field survey</span></button>
+ <div id="atlasScale" aria-hidden="true"></div>
+ <button id="atlasCredit">NASA · © OpenStreetMap · Overture <i data-icon="info"></i></button>
+ <div id="atlasTip" hidden></div>
+ <div id="atlasInspect" class="a-box" hidden><button id="atlasDismiss" aria-label="Dismiss map details"><i data-icon="x"></i></button><div id="atlasPoint"></div><button id="atlasInspectRoute"><i data-icon="footprints"></i>Explore street</button></div>
+ <div id="atlasMarker" hidden></div>
+ <section id="streetScene" aria-label="Modeled streets in Shenzhen" hidden>
+  <canvas id="streetWorld" tabindex="0" aria-label="Modeled street. Drag to look around. Use arrow keys to move and Escape to return."></canvas>
+  <div id="streetLoading" role="status">Building the street model…</div>
+  <button class="a-box" id="streetBack"><i data-icon="arrow-left"></i>Back to map</button>
+  <div id="streetPanel" class="a-box">
+   <button id="streetFold" aria-expanded="true" aria-label="Show street details"><i data-icon="chevron-up"></i></button>
+   <div id="streetArea"></div><h2 id="streetRoad"></h2><div id="streetModelSource"></div>
+   <div id="streetFacts">
+    <div class="streetFact"><div><i data-icon="users"></i>Population<button id="streetCell" role="switch" aria-label="Highlight the 2020 population grid cell" aria-checked="true" class="switch"></button></div>
+    <strong id="streetPop"></strong><span id="streetPopUnit"> est. residents</span><small>WorldPop · 2020 cell</small></div>
+    <div class="streetFact"><div><i data-icon="satellite"></i>Night lights</div><strong id="streetNight"></strong><span> nW/cm²/sr</span><small id="streetWhen"></small></div>
+    <div class="streetFact" id="streetReading"><div><i data-icon="sun"></i>Field survey</div><strong id="streetLux"></strong><small id="streetNearest"></small></div>
+    <div id="streetCoordinates"></div>
+   </div>
+   <div id="streetCompact"></div>
+  </div>
+  <button id="streetNorth" class="a-box" aria-label="Reset viewing direction" title="Face along the road"><i data-icon="navigation"></i></button>
+  <div class="a-box" id="streetLocator"><canvas id="streetMini" width="380" height="310" aria-label="North-up map with the model path and camera position"></canvas><span>N ↑</span></div>
+  <div id="streetBase">
+   <div id="streetTip">Drag to look around · Lighting and street details are illustrative</div>
+   <div class="a-box" id="streetPlayer">
+    <button id="streetPrev" title="Back 10 m" aria-label="Back 10 metres"><i data-icon="skip-back"></i></button>
+    <button id="streetPlay" aria-label="Play street model" aria-pressed="false"><i data-icon="play"></i></button>
+    <button id="streetNext" title="Forward 10 m" aria-label="Forward 10 metres"><i data-icon="skip-forward"></i></button>
+    <input id="streetRange" type="range" min="0" max="1" step=".1" value="0" aria-label="Position along the street model">
+    <span id="streetMeters"></span>
+   </div>
+  </div>
+ </section>
+</section>
+<main id="citymap">
+ <canvas id="scene" aria-label="Interactive 3D model of the survey in Futian, Shenzhen. Drag to rotate and scroll to zoom."></canvas>
+ <div id="loading"><span></span>Building Futian…</div>
+ <div id="labels"></div>
+ <div id="pin"><div id="tag"></div><div class="stem"></div></div>
+ <div id="hint" role="status"></div>
+ <aside class="pane" aria-label="Survey location">
+  <div class="where">FUTIAN <span>/</span> SHENZHEN <button id="collapse" title="Toggle details" aria-label="Toggle details" aria-expanded="true"><i data-icon="chevron-up"></i></button></div>
+  <h1 id="road">Hongli Road</h1>
+  <div class="date"><span id="zh" lang="zh">红荔路</span><b></b><span id="surveyDate">15 Aug 2026</span> <span class="time">· Night survey</span></div>
+  <button id="summary" aria-label="Show details"></button><div class="metrics">
+   <section class="light"><div class="name">Illuminance<button class="switch" id="light" role="switch" aria-checked="true" aria-label="Show measured light trail"></button></div>
+    <div class="number"><strong id="lux">—</strong> lx</div>
+    <div class="legend"><div class="spectrum"></div><div class="ticks"><span>0</span><span>2</span><span>5</span><span>12</span><span>25+</span></div></div>
+   </section>
+   <section class="people"><div class="name">Population<button class="switch" id="population" role="switch" aria-checked="false" aria-label="Show 2020 population grid"></button></div>
+    <div class="number"><strong id="residents">—</strong> <span>est. residents</span></div>
+    <div class="meta" id="popmeta">WorldPop 2020 · 86 × 92 m cell</div>
+    <div id="popLegend" hidden><div class="spectrum"></div><div class="ticks"><span>0</span><span>500</span><span>1,000+</span></div></div>
+   </section>
+  </div>
+  <div id="segmentTools" hidden><select id="runs" aria-label="3D route"></select><div class="meta" id="extent"></div></div>
+  <button id="enter" class="primary"><span>Enter street view</span><i data-icon="arrow-right"></i></button>
+ </aside>
+ <div id="tools">
+  <button id="compass" aria-label="Face north" title="Face north"><span><b>N</b><svg viewBox="0 0 20 24" width="18" height="22"><path d="M10 1L3 21L10 17Z" fill="#e46a39"/><path d="M10 1L17 21L10 17Z" fill="#464940"/></svg></span></button>
+  <div><button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button></div>
+  <button id="reset" title="Recenter view" aria-label="Recenter view"><i data-icon="scan"></i></button>
+ </div>
+ <div class="pane" id="navigator">
+  <div class="navtop"><div class="controls"><button id="prev" aria-label="Previous reading" title="Previous reading"><i data-icon="skip-back"></i></button><button id="play" title="Play survey" aria-label="Play survey"><i data-icon="play"></i></button><button id="next" title="Next reading" aria-label="Next reading"><i data-icon="skip-forward"></i></button></div>
+  <div class="progress"><b id="current"></b><span id="total"></span></div>
+  <div class="divider"></div>
+  <div class="profile"><span>Light profile</span><span class="unit">lx</span><span id="extra" hidden>+ Residents</span><span id="distance"></span></div>
+  </div>
+  <div id="chart"><svg viewBox="0 0 800 48" preserveAspectRatio="none" aria-hidden="true"></svg><div id="needle"></div><input type="range" id="scrub" min="0" max="1194" aria-label="Survey distance in metres"><div id="bubble" hidden></div></div>
+  <div class="segments"><button data-jump="8">Xinzhou Rd</button><button data-jump="28">Hongli Rd</button><button data-jump="41">Pengcheng 1st Rd</button></div>
+ </div>
+ <div class="pane" id="cellInfo" hidden><button class="icon" id="clear" aria-label="Close population details"><i data-icon="x"></i></button><div class="where">WORLDPOP · 2020</div><strong id="cellNumber"></strong><div class="meta" id="cellLoc"></div></div>
+ <div class="pane" id="mini"><canvas width="392" height="300" aria-label="Position along survey route"></canvas></div>
+ <div class="pane" id="targetInfo" hidden><button id="dismissTarget" aria-label="Dismiss target"><i data-icon="x"></i></button><strong id="targetName"></strong><div id="targetCoords"></div><button id="returnPlan">Back to test plan</button></div>
+ <div id="gesture"><i data-icon="move"></i><span></span></div>
+ <footer><button id="sources">© OpenStreetMap · Overture · WorldPop</button></footer>
+</main>
+<dialog id="toolDialog" class="testing"><div class="modalTitle"><h2 id="toolTitle"></h2><button id="cancelTool" class="icon" aria-label="Close"><i data-icon="x"></i></button></div><div id="toolContent"></div></dialog>
+<dialog id="guide">
+ <div class="modalTitle"><h2>Star Gaze field guide</h2><button class="icon" aria-label="Close guide" id="close"><i data-icon="x"></i></button></div>
+ <div class="content">
+  <h3>Shenzhen from space</h3>
+  <p>Start with the whole city. Select a district to compare its subdistricts, then select a neighborhood or keep zooming for buildings. The map tilts automatically. Drag to move, pinch or scroll to zoom, and right-drag to rotate. The compass restores north. Choose Citywide to return to Shenzhen. Select the layer name to keep a single map layer as you zoom.</p>
+  <p>The night layer uses corrected, gap-filled NOAA-20 VIIRS Day/Night Band imagery from <a href="https://viirsland.gsfc.nasa.gov/Products/NASA/BlackMarble.html" target="_blank" rel="noopener">NASA Black Marble</a> at about 500 m. Each date refers to the product day in UTC. Gap filling can use observations from earlier nights. The refresh button checks both tiles for matching product and date. If coverage is incomplete or the service is unavailable, the map retains the dated copy. The separate daytime layer shows clouds as well as the ground. Choose a date to find a clearer image. The automatic layer switches from satellite pixels to area percentages as you zoom. In 3D, select a building or reading for details.</p>
+  <p>The colors show radiance intervals in nW/cm²/sr from the <a href="https://gibs.earthdata.nasa.gov/colormaps/v1.3/VIIRS_DayNightBand_At_Sensor_Radiance.xml" target="_blank" rel="noopener">GIBS display scale</a>. The brightest band starts at 38.2. Its upper limit is unknown. Boundaries and streets provide context and do not add precision. The 2025 layer uses a separate numerical annual average from <a href="https://eogdata.mines.edu/products/vnl/" target="_blank" rel="noopener">Earth Observation Group, Colorado School of Mines</a> (VNL v2.2, CC BY 4.0).</p>
+  <h3>Regional gradient</h3>
+  <p>The regional scale is the percentage of valid satellite pixel centers at or above 20 nW/cm²/sr in each area. This threshold helps compare places. It has no regulatory or health meaning. Small samples can vary substantially. Nine districts and Dapeng New District are shown separately. The 74 subdistricts use mapped boundaries clipped at the shoreline. A few coastal grid cells have no matching subdistrict. The figures describe areas on this map and can differ from official statistics.</p>
+  <p>Satellite radiance measures light reaching the sensor in orbit. Field illuminance is measured in lux at street level. The field overlay plots eligible 20 m cell medians. Where enough points are nearby, it also shades a short distance between them using inverse-distance weighting. Neither satellite nor population values can validate a lux reading.</p>
+  <h3>City buildings and residents</h3>
+  <p>In any district, zoom down to the buildings and select a road or a roof. Choose Explore street to open a 1.7 m view on a nearby mapped road. The local model uses the same roofs and roads as the map. It follows the available centerline for up to 245 m in either direction. The inset shows your position. Drag to look around, press Play or use the arrow keys to move. Map coverage varies and the model cannot establish access. Road widths, elevations, windows, trees and lamps are illustrative. Satellite light and estimated residents refer to the cell at the camera. A lux label appears only for a surveyed cell within 25 m. Use the Futian 3D tab to follow the detailed measured corridor.</p>
+  <p>Tap a building in the tilted map to inspect its height source. The map uses tagged heights and then floor counts at 3.15 m per floor. Where both are missing, it samples positive values from <a href="https://doi.org/10.5281/zenodo.7064268" target="_blank" rel="noopener">Wanben Wu’s CNBH 10 m model</a> (2020 estimates, CC BY 4.0). That model describes grid cells and can miss tall or newly built structures. Roofs without usable data use an illustrative 9 m height. Coverage varies. The population layer counts estimated 2020 residents per WorldPop cell. The displayed area totals sum only valid cells with centers inside the area. A cell with no estimate is left empty.</p>
+  <p>We acknowledge the use of imagery provided by services from NASA's <a href="https://nasa-gibs.github.io/gibs-api-docs/" target="_blank" rel="noopener">Global Imagery Browse Services (GIBS)</a>, part of NASA's Earth Science Data and Information System (ESDIS). The map uses <a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre GL JS</a> with modified Overture Maps 2026-12-16.0 data, © OpenStreetMap contributors, Qian Shi et al. (2023) and ESA WorldCover, CC BY 4.0. Map extracts are available below.</p>
+  <p>Relief produced using <a href="https://registry.opendata.aws/copernicus-dem/" target="_blank" rel="noopener">Copernicus WorldDEM-30</a> © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.</p>
+  <button id="atlasGeo">Download region values · GeoJSON</button>
+  <button id="atlasMeta">Download satellite and map sources</button>
+  <button id="atlasTiles">Download roads and buildings · ODbL</button>
+  <button id="atlasLicense">Map software licenses</button>
+  <h3>Testing the product</h3>
+  <p>Upload a sensor CSV to analyze a new test. Choose Analysis to see the entire survey, including points beyond the Futian 3D model. Next tests ranks locations for further measurement. Shenzhen priorities compares areas farther from the survey. In Analysis, AI cross-check shows how the model evaluated withheld locations and which observations merit another look. The detailed Futian model follows 1.19 km of the August 15, 2026 Shenzhen survey. Select a point on the route or the light profile to move there. Use the arrow keys to step or the play button to follow the drive.</p>
+  <h3>Explore the streets</h3>
+  <p>Drag to orbit the 3D map, right-drag or use two fingers to pan, and scroll or pinch to zoom. In street view, drag to look around and use the player to travel along the route. The camera follows the surveyed path at 1.7 m.</p>
+  <h3>Light measurements</h3>
+  <p>On the Futian route, Star Gaze grouped 63 eligible measurements from <em>star_eye_data 11.csv</em> into 49 cells, each about 20 m across. A dot shows the median illuminance in lux. The line connects samples. The light profile uses a log(1 + lux) scale so the low readings stay visible. With Population on, the mint steps behind the profile show residents per grid cell, scaled from zero to the highest estimate along this route. The glow on the road is a visual aid. One bright reading alone cannot establish harmful light pollution.</p>
+  <h3>Population</h3>
+  <p>Turn on Population for a grid of estimated residents. Taller, brighter cells represent more people. Select a cell in the 3D map to inspect it. At street level the highlighted area shows the selected survey cell’s surrounding population grid square.</p>
+  <p>The Futian route spans 15 distinct population cells. Several stops can belong to the same cell, so adding the population at each stop would double-count some residents. Each estimate covers an entire 86 × 92 m cell in 2020. It cannot tell us how many people were outdoors, lived in one building or experienced a given light level. Missing cells are left empty.</p>
+  <p><a href="https://doi.org/10.5258/SOTON/WP00645" target="_blank" rel="noopener">WorldPop and CIESIN</a> via <a href="https://worldpop.arcgis.com/arcgis/rest/services/WorldPop_Total_Population_100m/ImageServer" target="_blank" rel="noopener">Esri</a>, cropped and rounded. <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+  <h3>3D reconstruction</h3>
+  <p id="model"></p><p>Building faces, windows, luminaires, trees, road signs, fencing, lane markings and the night sky are illustrative. GPS and map offsets can place readings beside a mapped lane. Street view is a navigable model with a level ground plane.</p>
+  <p>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and <a href="https://docs.overturemaps.org/attribution/#buildings" target="_blank" rel="noopener">Overture Maps Foundation</a> under <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>. Supplemental roofprints from <a href="https://doi.org/10.5281/zenodo.8174931" target="_blank" rel="noopener">Qian Shi et al. (2023)</a>, CC BY 4.0, clipped and simplified for Futian. OSM heights, floor counts and footprints are map records.</p>
+  <button id="csv" class="primary"><i data-icon="download"></i>Survey and population CSV</button>
+  <button id="geo">Download map data · ODbL</button>
+ </div>
+</dialog>
+</body></html>

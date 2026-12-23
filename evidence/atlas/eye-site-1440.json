@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "findings": [
+    "Yuehai camera is in the selected region",
+    "Yuehai rail reports the camera cell from both real layers",
+    "Yuehai has no invented field reading",
+    "Yuehai switches rendering layers",
+    "Missing WorldPop stays unavailable",
+    "Move 10 m and play",
+    "Scrub and look around while paused",
+    "Yuehai returns to the local buildings",
+    "Matian camera is in the selected region",
+    "Matian rail reports the camera cell from both real layers",
+    "Matian has no invented field reading",
+    "Matian switches rendering layers",
+    "Toggle cell highlight",
+    "Matian returns to the local buildings",
+    "Shajing camera is in the selected region",
+    "Shajing rail reports the camera cell from both real layers",
+    "Shajing has no invented field reading",
+    "Shajing switches rendering layers",
+    "Toggle cell highlight",
+    "Shajing returns to the local buildings",
+    "Dalang camera is in the selected region",
+    "Dalang rail reports the camera cell from both real layers",
+    "Dalang has no invented field reading",
+    "Dalang switches rendering layers",
+    "Toggle cell highlight",
+    "Dalang returns to the local buildings",
+    "Guiyuan camera is in the selected region",
+    "Guiyuan rail reports the camera cell from both real layers",
+    "Guiyuan has no invented field reading",
+    "Guiyuan switches rendering layers",
+    "Toggle cell highlight",
+    "Guiyuan returns to the local buildings",
+    "Buji camera is in the selected region",
+    "Buji rail reports the camera cell from both real layers",
+    "Buji has no invented field reading",
+    "Buji switches rendering layers",
+    "Toggle cell highlight",
+    "Buji returns to the local buildings",
+    "Yantian camera is in the selected region",
+    "Yantian rail reports the camera cell from both real layers",
+    "Yantian has no invented field reading",
+    "Yantian switches rendering layers",
+    "Toggle cell highlight",
+    "Yantian returns to the local buildings",
+    "Pingshan camera is in the selected region",
+    "Pingshan rail reports the camera cell from both real layers",
+    "Pingshan has no invented field reading",
+    "Pingshan switches rendering layers",
+    "Toggle cell highlight",
+    "Pingshan returns to the local buildings",
+    "Kuichong camera is in the selected region",
+    "Kuichong rail reports the camera cell from both real layers",
+    "Kuichong has no invented field reading",
+    "Kuichong switches rendering layers",
+    "Toggle cell highlight",
+    "Kuichong returns to the local buildings",
+    "Real model-review point opens the survey layer in the street viewer",
+    "Escape returns to map",
+    "No runtime errors"
+  ],
+  "scenes": [
+    {
+      "id": 4,
+      "area": "Yuehai",
+      "road": "Yijing 4th Road",
+      "elapsed": 179,
+      "xy": [
+        113.94117545161578,
+        22.518289491731643
+      ],
+      "night": "≥ 38.2",
+      "people": "—",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 1,
+      "area": "Matian",
+      "road": "Local street",
+      "elapsed": 150,
+      "xy": [
+        113.87792350418357,
+        22.785429470752515
+      ],
+      "night": "≥ 38.2",
+      "people": "150",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 2,
+      "area": "Shajing",
+      "road": "Secondary road",
+      "elapsed": 159,
+      "xy": [
+        113.80198613720984,
+        22.742980133630944
+      ],
+      "night": "13 – 13.2",
+      "people": "129",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 3,
+      "area": "Dalang",
+      "road": "Path",
+      "elapsed": 141,
+      "xy": [
+        114.00445944789425,
+        22.652683030819436
+      ],
+      "night": "≥ 38.2",
+      "people": "266",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 6,
+      "area": "Guiyuan",
+      "road": "Access road",
+      "elapsed": 129,
+      "xy": [
+        114.1046154499054,
+        22.544844040237262
+      ],
+      "night": "≥ 38.2",
+      "people": "528",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 7,
+      "area": "Buji",
+      "road": "Local street",
+      "elapsed": 145,
+      "xy": [
+        114.10915911197662,
+        22.60369551066532
+      ],
+      "night": "≥ 38.2",
+      "people": "372",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 8,
+      "area": "Yantian",
+      "road": "Mingzhu Boulevard",
+      "elapsed": 138,
+      "xy": [
+        114.24420192248249,
+        22.592649820579258
+      ],
+      "night": "≥ 38.2",
+      "people": "121",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 9,
+      "area": "Pingshan",
+      "road": "山吓路",
+      "elapsed": 133,
+      "xy": [
+        114.33695912361145,
+        22.703251243069165
+      ],
+      "night": "≥ 38.2",
+      "people": "84",
+      "field": "No surveyed cell within 25 m"
+    },
+    {
+      "id": 10,
+      "area": "Kuichong",
+      "road": "Local street",
+      "elapsed": 126,
+      "xy": [
+        114.41903362153704,
+        22.63317960082988
+      ],
+      "night": "≥ 38.2",
+      "people": "34",
+      "field": "No surveyed cell within 25 m"
+    }
+  ]
+}

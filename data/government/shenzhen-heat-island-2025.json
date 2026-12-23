@@ -1,0 +1,17 @@
+{
+  "publisher": "Shenzhen Meteorological Bureau",
+  "report_title": "深圳市2025年城市热岛监测公报",
+  "publication_date": "2026-04-03",
+  "observation_year": 2025,
+  "geography": "Shenzhen citywide",
+  "measure": "Urban heat island intensity",
+  "unit": "°C",
+  "periods": [
+    {"period": "Calendar year", "year_2025": 0.75, "year_2024": 0.77},
+    {"period": "June–August", "year_2025": 0.30, "year_2024": 0.49}
+  ],
+  "source_url": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/chengshiredaojiance/content/post_12722342.html",
+  "pdf_url": "https://weather.sz.gov.cn/attachment/1/1700/1700777/12722342.pdf",
+  "pdf_sha256": "34113b6a41d71841f1be61f54d574be5444e7987b584cc2ad414f4217c8296f7",
+  "reference": "Summary and sections 1–2, pages 1 and 3"
+}

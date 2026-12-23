@@ -1,0 +1,58 @@
+Star Gaze • Sending a sensor survey
+
+Use one upload key per meter. Sign in to the product testing site and create
+a device. Save the key in the sending device or in a private relay’s secret
+store. The site shows it once. Revoke a lost key and register a new one.
+Revocation blocks future submissions and preserves previously saved surveys.
+
+Local testing
+The address 127.0.0.1 only reaches a server on the same computer. A physical
+meter needs either a relay on this Mac or an authorized HTTPS deployment the
+meter can reach. Do not send credentials over plain HTTP on a network. Never
+put the key in a URL, public source code, a screenshot or a shared CSV.
+
+Delivery contract
+POST /api/device/upload?name=futian.csv&utcOffset=8
+Authorization: Bearer <private upload key>
+Content-Type: text/csv; charset=utf-8
+
+Send the CSV bytes as the entire request body. No browser session or multipart
+form is needed. A server or meter can omit Origin. Browser requests must be
+same-origin. The name and utcOffset query parameters are optional. The server
+assigns the device and owner from the key and saves the batch privately.
+
+Example CSV
+timestamp,latitude,longitude,lux,gps_hdop,gps_satellites,gps_fix_age_ms,status
+2026-08-15T21:55:00+08:00,22.550563,114.044419,31.545,1.1,12,74,OK
+2026-08-15T21:55:02+08:00,22.550542,114.044580,0.433,1.2,12,80,OK
+
+Use UTF-8 with one header and one reading per line. Include timestamp with
+seconds, latitude and longitude in decimal degrees, and illuminance in lux.
+The meter’s local_timestamp column is also accepted. A timestamp without a
+zone uses the supplied UTC offset in hours, default +8. Include quality
+columns when available. A missing coordinate may be blank. Unmapped entries
+stay in the source file for review. The sample above illustrates the format.
+
+Example from this Mac, with STAR_GAZE_KEY set privately in the environment
+and survey.csv in the current folder
+
+printf 'Authorization: Bearer %s\n' "$STAR_GAZE_KEY" | curl --noproxy 127.0.0.1 --fail-with-body -H @- -H 'Content-Type: text/csv' --data-binary @survey.csv 'http://127.0.0.1:5197/api/device/upload?name=survey.csv&utcOffset=8'
+
+Responses
+HTTP 201 creates a private campaign. HTTP 200 with alreadyImported=true
+acknowledges a retry. The response includes the campaign id, rows, mapped
+count and automatic analysis status. If pending, the server retries analysis.
+The device key cannot retrieve survey data, approve publication or manage
+other devices. View details from the owning account.
+
+Queue one file per survey or bounded batch. Reuse identical bytes and UTC
+offset on retry. With the same meter and offset, renaming a retry retains
+the original campaign. A changed or appended file creates another campaign,
+so avoid resending cumulative files. Maximum 1,500,000 bytes and 5,000
+readings per batch. The local pilot stores up to 12,000 source rows and
+10,000 unique readings per account.
+
+For 401, check the device key. For 400, 413, 415 or 422, correct the request
+or file. For 409, check account capacity. For 429, 503 or a network timeout,
+retain the batch and retry later with increasing delays. Keep the original
+file until the server acknowledges receipt.

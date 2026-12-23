@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "errors": [],
+  "findings": [
+    "Mac server default",
+    "Mac server tab=city&layer=regions",
+    "Mac server tab=city&layer=population",
+    "Mac server tab=city&region=4&stage=3d",
+    "Mac server tab=city&zone=25&stage=street",
+    "Mac server tab=devices",
+    "Mac server tab=plan",
+    "Mac server tab=upload",
+    "Mac server tab=analysis",
+    "Mac server tab=plan&rank=4",
+    "Mac server stop=25&view=street&pop=1",
+    "Offline file default",
+    "Offline file tab=city&layer=regions",
+    "Offline file tab=city&layer=population",
+    "Offline file tab=city&region=4&stage=3d",
+    "Offline file tab=city&zone=25&stage=street",
+    "Offline file tab=devices",
+    "Offline file tab=plan",
+    "Offline file tab=upload",
+    "Offline file tab=analysis",
+    "Offline file tab=plan&rank=4",
+    "Offline file stop=25&view=street&pop=1"
+  ]
+}

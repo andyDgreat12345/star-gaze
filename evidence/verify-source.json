@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "sourceRows": 567,
+  "eligible": 460,
+  "sites": 309,
+  "selectedReadings": 63,
+  "selectedSites": 49,
+  "routeMeters": 1193.54,
+  "nativePopulationCells": 15,
+  "missingPopulation": 0,
+  "buildings": 1340
+}

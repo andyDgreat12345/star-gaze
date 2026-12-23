@@ -1,0 +1,402 @@
+{
+  "checks": [
+    "Window shows the shoreline illustration",
+    "Window shows the survey marker",
+    "Window date selection recomputes the selected night",
+    "Guangming indexed by its geographic outline",
+    "Guangming returns to whole-city view",
+    "Bao’an indexed by its geographic outline",
+    "Bao’an returns to whole-city view",
+    "Longhua indexed by its geographic outline",
+    "Longhua returns to whole-city view",
+    "Nanshan indexed by its geographic outline",
+    "Nanshan returns to whole-city view",
+    "Futian indexed by its geographic outline",
+    "Futian returns to whole-city view",
+    "Luohu indexed by its geographic outline",
+    "Luohu returns to whole-city view",
+    "Longgang indexed by its geographic outline",
+    "Longgang returns to whole-city view",
+    "Yantian indexed by its geographic outline",
+    "Yantian returns to whole-city view",
+    "Pingshan indexed by its geographic outline",
+    "Pingshan returns to whole-city view",
+    "Dapeng indexed by its geographic outline",
+    "Dapeng returns to whole-city view",
+    "Subdistrict point and outline visible",
+    "No runtime errors across geographic selection, scaling and layer changes"
+  ],
+  "sizes": [
+    {
+      "stage": "Guangming",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Guangming",
+      "clipped": false
+    },
+    {
+      "stage": "Bao’an",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Bao’an",
+      "clipped": false
+    },
+    {
+      "stage": "Longhua",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Longhua",
+      "clipped": false
+    },
+    {
+      "stage": "Nanshan",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Nanshan",
+      "clipped": false
+    },
+    {
+      "stage": "Futian",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Futian",
+      "clipped": false
+    },
+    {
+      "stage": "Luohu",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Luohu",
+      "clipped": false
+    },
+    {
+      "stage": "Longgang",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Longgang",
+      "clipped": false
+    },
+    {
+      "stage": "Yantian",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Yantian",
+      "clipped": false
+    },
+    {
+      "stage": "Pingshan",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Pingshan",
+      "clipped": false
+    },
+    {
+      "stage": "Dapeng",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Dapeng",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1280,
+      "h": 720,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1536,
+      "h": 864,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1366,
+      "h": 768,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1440,
+      "h": 900,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1365,
+      "h": 820,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1600,
+      "h": 1000,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1920,
+      "h": 1080,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1200,
+      "h": 790,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 1024,
+      "h": 768,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 980,
+      "h": 721,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 860,
+      "h": 730,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 800,
+      "h": 590,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 820,
+      "h": 1180,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 768,
+      "h": 1024,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 535,
+      "h": 650,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 674,
+      "h": 664,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 600,
+      "h": 756,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 430,
+      "h": 932,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 390,
+      "h": 844,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 375,
+      "h": 667,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "blocks",
+      "w": 320,
+      "h": 568,
+      "banner": false,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Lianhua",
+      "clipped": false
+    },
+    {
+      "stage": "day",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Shenzhen",
+      "clipped": false
+    },
+    {
+      "stage": "population",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Shenzhen",
+      "clipped": false
+    },
+    {
+      "stage": "annual",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Shenzhen",
+      "clipped": false
+    },
+    {
+      "stage": "regions",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Shenzhen",
+      "clipped": false
+    },
+    {
+      "stage": "night",
+      "w": 674,
+      "h": 710,
+      "banner": true,
+      "panelScroll": 0,
+      "over": [],
+      "atlas": "Shenzhen",
+      "clipped": false
+    }
+  ],
+  "errors": []
+}

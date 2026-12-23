@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "Mobile direct upload link opens CSV dialog",
+    "File preview before sign-in",
+    "Signed out upload is retained through registration",
+    "Private survey report opens after saving",
+    "Private report loads from direct URL",
+    "Device management does not show the key again",
+    "Device HTTP push accepted",
+    "New delivery appears in the survey list without refresh",
+    "Delivered GPS and lux reached street view",
+    "Following opens the active meter on the city map",
+    "Second private batch accepted",
+    "Follow refreshes the map in Nanshan without a manual selection",
+    "Nanshan reading reaches the mapped street model",
+    "Stop following releases the display",
+    "Revoked key can no longer submit",
+    "Signed out account clears private selections",
+    "No JS errors"
+  ],
+  "errors": []
+}

@@ -1,0 +1,249 @@
+{
+  "sz-light-atlas": {
+    "name": "Shenzhen–Wuhan University · High-Precision Light Pollution Map",
+    "title_zh": "深圳绘制全国首套高精度光污染地图支撑精准科学治光",
+    "publisher": "Shenzhen Municipal Ecology and Environment Bureau",
+    "producers": [
+      "Guangdong Shenzhen Ecological Environment Monitoring Center Station",
+      "School of Remote Sensing and Information Engineering, Wuhan University",
+      "Project partners"
+    ],
+    "kind": "published_report",
+    "availability": "Announcement only",
+    "resolution": "Shenzhen citywide · grid size unverified",
+    "units": "Indicator-specific",
+    "cadence": "Announced September 8, 2025",
+    "published_on": "2025-09-08",
+    "url": "https://meeb.sz.gov.cn/gkmlpt/content/12/12366/post_12366607.html",
+    "note": "The team combined satellite imagery and ground calibration to model the city’s nighttime light environment. The official release describes three indicators. A public georeferenced grid or tile service and its reuse terms have yet to be verified.",
+    "indicators": [
+      "Eye-level vertical illuminance",
+      "Glare index",
+      "Night-sky brightness"
+    ],
+    "method_url": "https://www.sz.gov.cn/attachment/1/1301/1301122/10614599.pdf",
+    "access_url": "https://opendata.sz.gov.cn/interaction/demand/toDemand",
+    "analysis_use": "Reference only. Star Gaze measures upward-facing illuminance. Atlas values are unavailable for point comparisons.",
+    "keywords": [
+      "China’s first high-precision light pollution map",
+      "光污染地图",
+      "光环境",
+      "垂直照度",
+      "眩光指数",
+      "夜空亮度",
+      "武汉大学"
+    ]
+  },
+  "sz-xichong": {
+    "name": "Shenzhen Meteorological Bureau · Xichong night-sky brightness",
+    "title_zh": "西涌暗夜社区：已从“个案探索”走向“模式输出”",
+    "publisher": "Shenzhen Meteorological Bureau",
+    "kind": "numeric_snapshot",
+    "availability": "Published figures",
+    "resolution": "Xichong Dark Sky Community",
+    "units": "mag/arcsec²",
+    "cadence": "2022 and 2025 · clear, moonless nights",
+    "published_on": "2026-10-14",
+    "url": "https://weather.sz.gov.cn/xingxigongkai/gongzuodongtai/content/post_13020595.html",
+    "note": "These two published figures describe the sky over Xichong on clear, moonless nights. A larger magnitude indicates a darker sky. The bulletin gives no individual timestamps or instrument positions.",
+    "annual": [
+      {
+        "year": 2022,
+        "sky_mag_arcsec2": 18.5
+      },
+      {
+        "year": 2025,
+        "sky_mag_arcsec2": 19.7
+      }
+    ],
+    "location": {
+      "latitude": 22.4798,
+      "longitude": 114.531,
+      "meaning": "Representative community location",
+      "source_url": "https://darksky.org/places/xichong-shenzhen-dark-sky-community/"
+    },
+    "analysis_use": "Historical community reference. Ground illuminance, repeat-visit changes and survey coverage use field observations only.",
+    "keywords": [
+      "西涌",
+      "夜空亮度",
+      "天光背景亮度",
+      "暗夜"
+    ]
+  },
+  "sz-road-lighting": {
+    "name": "Shenzhen Urban Management Bureau · road-lighting inventory",
+    "title_zh": "深圳市城市管理和综合执法局2025年主要统计指标分析报告",
+    "publisher": "Shenzhen Municipal Urban Management and Law Enforcement Bureau",
+    "kind": "numeric_snapshot",
+    "availability": "Published figures",
+    "resolution": "Shenzhen totals and 10 district totals",
+    "units": "Lamps, km, kWh and kW",
+    "cadence": "2012–2025 city totals · 2025 district counts",
+    "published_on": "2026-04-24",
+    "url": "https://cgj.sz.gov.cn/gkmlpt/content/12/12753/post_12753708.html",
+    "note": "Table 1 reports road lamps, lit road length, annual electricity use and installed lighting capacity. The district breakdown counts road lamps at year-end 2025. Electricity and capacity are converted from the report’s ten-thousand-unit scale.",
+    "annual": [
+      {
+        "year": 2012,
+        "road_lamps": 240718,
+        "lit_road_km": 5100.0,
+        "electricity_kwh": 242660000,
+        "installed_kw": 60400
+      },
+      {
+        "year": 2013,
+        "road_lamps": 250771,
+        "lit_road_km": 6373.6,
+        "electricity_kwh": 254452000,
+        "installed_kw": 60600
+      },
+      {
+        "year": 2014,
+        "road_lamps": 275768,
+        "lit_road_km": 6706.6,
+        "electricity_kwh": 221630000,
+        "installed_kw": 48000
+      },
+      {
+        "year": 2015,
+        "road_lamps": 305062,
+        "lit_road_km": 7000.0,
+        "electricity_kwh": 234540000,
+        "installed_kw": 51000
+      },
+      {
+        "year": 2016,
+        "road_lamps": 405500,
+        "lit_road_km": 6450.0,
+        "electricity_kwh": 244200000,
+        "installed_kw": 53200
+      },
+      {
+        "year": 2017,
+        "road_lamps": 406566,
+        "lit_road_km": 6460.0,
+        "electricity_kwh": 244250000,
+        "installed_kw": 53200
+      },
+      {
+        "year": 2018,
+        "road_lamps": 432964,
+        "lit_road_km": 7327.19,
+        "electricity_kwh": 261788200,
+        "installed_kw": 59800
+      },
+      {
+        "year": 2019,
+        "road_lamps": 479357,
+        "lit_road_km": 7716.18,
+        "electricity_kwh": 281353800,
+        "installed_kw": 64400
+      },
+      {
+        "year": 2020,
+        "road_lamps": 520581,
+        "lit_road_km": 8108.98,
+        "electricity_kwh": 303861800,
+        "installed_kw": 90800
+      },
+      {
+        "year": 2021,
+        "road_lamps": 554400,
+        "lit_road_km": 6513.96,
+        "electricity_kwh": 290627500,
+        "installed_kw": 66500
+      },
+      {
+        "year": 2022,
+        "road_lamps": 604318,
+        "lit_road_km": 8568.94,
+        "electricity_kwh": 228040200,
+        "installed_kw": 69800
+      },
+      {
+        "year": 2023,
+        "road_lamps": 614949,
+        "lit_road_km": 8744.37,
+        "electricity_kwh": 266587400,
+        "installed_kw": 66400
+      },
+      {
+        "year": 2024,
+        "road_lamps": 628101,
+        "lit_road_km": 8961.0,
+        "electricity_kwh": 318438600,
+        "installed_kw": 78300
+      },
+      {
+        "year": 2025,
+        "road_lamps": 643793,
+        "lit_road_km": 8443.82,
+        "electricity_kwh": 264262000,
+        "installed_kw": 63000
+      }
+    ],
+    "district_year": 2025,
+    "districts": [
+      {
+        "district": "Futian",
+        "name_zh": "福田区",
+        "road_lamps": 30517
+      },
+      {
+        "district": "Luohu",
+        "name_zh": "罗湖区",
+        "road_lamps": 16370
+      },
+      {
+        "district": "Yantian",
+        "name_zh": "盐田区",
+        "road_lamps": 7171
+      },
+      {
+        "district": "Nanshan",
+        "name_zh": "南山区",
+        "road_lamps": 63359
+      },
+      {
+        "district": "Bao’an",
+        "name_zh": "宝安区",
+        "road_lamps": 173609
+      },
+      {
+        "district": "Longgang",
+        "name_zh": "龙岗区",
+        "road_lamps": 136528
+      },
+      {
+        "district": "Longhua",
+        "name_zh": "龙华区",
+        "road_lamps": 98107
+      },
+      {
+        "district": "Pingshan",
+        "name_zh": "坪山区",
+        "road_lamps": 21492
+      },
+      {
+        "district": "Guangming",
+        "name_zh": "光明区",
+        "road_lamps": 74155
+      },
+      {
+        "district": "Dapeng",
+        "name_zh": "大鹏新区",
+        "road_lamps": 22485
+      }
+    ],
+    "analysis_use": "Infrastructure context. The bureau reports aggregate counts and supplies no individual lamp coordinates or measured lux in this table.",
+    "keywords": [
+      "城市照明",
+      "路灯",
+      "道路照明",
+      "street lights",
+      "streetlights",
+      "street lighting",
+      "lamps"
+    ]
+  }
+}

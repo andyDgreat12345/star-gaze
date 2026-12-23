@@ -1,0 +1,93 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1440,
+      "pageExcess": 0,
+      "masthead": 70,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 1220,
+      "pageExcess": 0,
+      "masthead": 70,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 1080,
+      "pageExcess": 0,
+      "masthead": 87,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 980,
+      "pageExcess": 0,
+      "masthead": 87,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 875,
+      "pageExcess": 0,
+      "masthead": 82,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 768,
+      "pageExcess": 0,
+      "masthead": 82,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 615,
+      "pageExcess": 0,
+      "masthead": 80,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 430,
+      "pageExcess": 0,
+      "masthead": 80,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 390,
+      "pageExcess": 0,
+      "masthead": 80,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 375,
+      "pageExcess": 0,
+      "masthead": 116,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    },
+    {
+      "width": 320,
+      "pageExcess": 0,
+      "masthead": 116,
+      "navOverflow": false,
+      "navOverlap": false,
+      "display": "Observation map"
+    }
+  ]
+}
